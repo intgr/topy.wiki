@@ -1,5 +1,5 @@
 Welcome to the topy wiki!
 
-Pages:
+### Pages:
 
 * [TODO](TODO) - missing & desired features
